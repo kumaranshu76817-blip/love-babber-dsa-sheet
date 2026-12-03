@@ -104,6 +104,9 @@ public class bst {
             root = insert(root, nodes[i]);
         }
 
+
+        // System.out.print(root.data + " ");
+        inorder(root);
         
         // inorder(root);
         if(search(root, 2)){
@@ -111,6 +114,9 @@ public class bst {
         }else{
             System.out.println("not found");
         }
+
+        delete(root, 5);
+        inorder(root);
 
     }
 }
